@@ -12,3 +12,11 @@ Collection of defensive CloudTrail queries
 ## Malicious Lifecyle Configuration
 
 `SageMakerMaliciousLifecycleConfig.sql`
+
+## Training Job Recon
+
+`SageMakerTrainingJobRecon.sql`
+
+## Notebook Code Execution
+
+`SageMakerNotebookCodeExecution.sql`
